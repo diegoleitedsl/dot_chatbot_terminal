@@ -1,0 +1,9 @@
+services:
+  chatbot:
+    build: .
+    container_name: chatbot_app
+    stdin_open: true
+    tty: true
+    env_file:
+      - .env # Armazena API_KEY
+    restart: "no"
